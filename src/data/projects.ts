@@ -19,7 +19,7 @@ export const projectsData: Project[] = [
     tech: "Astro, TypeScript, three.js, GSAP, Blender",
     image: "/images/projects/sunchips.webp",
     githubUrl: "",
-    demoUrl: "https://leultew.github.io/SunChips/",
+    demoUrl: "https://leultew-sunchips.netlify.app",
     categories: ["Web Development","Graphics & Algorithms"]
   },
 

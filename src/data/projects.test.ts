@@ -39,8 +39,11 @@ describe('projectsData', () => {
   });
   it('leads with SUN Chips Ethiopia and AGI Readiness, each with a real preview image', () => {
     expect(projectsData.slice(0, 2).map((p) => p.title)).toEqual(['SUN Chips Ethiopia', 'AGI Readiness']);
+    expect(projectsData.slice(0, 2).map((p) => p.demoUrl)).toEqual([
+      'https://leultew-sunchips.netlify.app',
+      'https://leultew.github.io/agi-readiness/',
+    ]);
     projectsData.slice(0, 2).forEach((project) => {
-      expect(project.demoUrl).toMatch(/^https:\/\/leultew\.github\.io\//);
       expect(Object.keys(previews)).toContain(`/public${project.image}`);
     });
   });
